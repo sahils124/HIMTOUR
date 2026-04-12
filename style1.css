@@ -1,0 +1,144 @@
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	height: 100%;
+}
+
+body {
+	font-size: 11pt;
+	line-height: 1.75em;
+	background: #F0F3F5;
+	color: #c2cece;
+	text-align: justify;
+	cursor: default;
+	background-repeat: no-repeat;
+}
+
+div.wrap {
+	width: 100%;
+	text-align: left;
+}
+
+div#top div#nav {
+	float: left;
+	clear: both;
+	width: 90%;
+	height: 52px;
+}
+
+	div#top div#nav ul {
+		float: left;
+		width: 1180px;
+		height: 52px;
+		list-style-type: none;
+	}
+
+div#nav ul li {
+	float: left;
+	height: 52px;
+}
+
+	div#nav ul li a {
+		border: 0;
+		height: 52px;
+		display: block;
+		line-height: 52px;
+		text-indent: -9999px;
+	}
+
+div#header {
+	position: relative;
+	margin-top: -10px;
+	padding: 0;
+	height: 270px;
+	width: 1180px;
+	margin: 0 0 0 0;
+	background: #4E6474;
+}
+
+div#video-header {
+	height: 1180px;
+	margin: -1px 0 0;
+}
+
+div#header div.wrap {
+	height: 260px;
+}
+
+div#header div#slide-holder {
+	width: 1180px;
+	height: 264px;
+	position: absolute;
+}
+
+	div#header div#slide-holder div#slide-runner {
+		top: 9px;
+		width: 1180px;
+		height: 270px;
+		overflow: hidden;
+		position: absolute;
+	}
+
+	div#header div#slide-holder img {
+		margin: 0;
+		display: none;
+		position: absolute;
+	}
+
+	div#header div#slide-holder div#slide-controls {
+		left: 0;
+		bottom: 228px;
+		width: 1180px;
+		height: 46px;
+		display: none;
+		position: absolute;
+		background: url(images/slide-bg.png) 0 0;
+	}
+
+		div#header div#slide-holder div#slide-controls p.text {
+			float: left;
+			color: #d4c9c9;
+			display: inline;
+			font-size: 10px;
+			line-height: 16px;
+			margin: 15px 0 0 20px;
+			text-transform: uppercase;
+		}
+
+		div#header div#slide-holder div#slide-controls p#slide-nav {
+			float: right;
+			height: 24px;
+			display: inline;
+			margin: 11px 15px 0 0;
+		}
+
+			div#header div#slide-holder div#slide-controls p#slide-nav a {
+				float: left;
+				width: 24px;
+				height: 24px;
+				display: inline;
+				font-size: 11px;
+				margin: 0 5px 0 0;
+				line-height: 24px;
+				font-weight: bold;
+				text-align: center;
+				text-decoration: none;
+				background-position: 0 0;
+				background-repeat: no-repeat;
+			}
+
+				div#header div#slide-holder div#slide-controls p#slide-nav a.on {
+					background-position: 0 -24px;
+				}
+
+			div#header div#slide-holder div#slide-controls p#slide-nav a {
+				background-image: url(images/silde-nav.png);
+			}
+
+div#nav ul li a {
+	background: url(images/nav.png) no-repeat;
+}

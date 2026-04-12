@@ -1,0 +1,475 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-size: 11pt;
+	line-height: 1.75em;
+	background: #F0F3F5;
+	color: #3C3D3D;
+	text-align: justify;
+}
+
+body, input {
+	font-family: Tahoma, sans-serif;
+}
+
+#sub-page #get-touch .con {
+	padding: 10px;
+}
+
+.clear {
+	clear: both;
+}
+
+.con img {
+	vertical-align: middle;
+	margin-right: 0px;
+}
+
+br.clear {
+	clear: both;
+}
+
+form {
+	margin: 0;
+	padding: 0;
+}
+
+h1, h2, h3, h4 {
+	text-transform: lowercase;
+	font-weight: normal;
+}
+
+h2 {
+	font-size: 17px;
+	text-transform: uppercase;
+	border-bottom: 1px solid #ccc;
+	line-height: 40px;
+	color: #6fa000;
+}
+
+h2, h3, h4 {
+	margin-bottom: 1em;
+	font-family: Tahoma, sans-serif;
+	color: #000;
+}
+
+h3 {
+	font-size: 1.5em;
+}
+
+h4 {
+	font-size: 1.25em;
+}
+
+img.left {
+	float: left;
+	margin: 8px 20px 0px 0;
+}
+
+img.top {
+	margin: 8px 0 20px 0;
+}
+
+label.login {
+	display: block;
+	margin: 0 0 6px 0;
+}
+
+p {
+	margin-bottom: 1.5em;
+}
+
+ul {
+	margin-bottom: 1.5em;
+}
+
+	ul h4 {
+		margin-bottom: 0.35em;
+	}
+
+label {
+	text-transform: lowercase;
+}
+
+.blogpost h2 {
+	margin: 0 0 10px 0;
+}
+
+.form {
+	margin: 0 0 28px 0;
+}
+
+.inputBox, .inputTextArea {
+	width: 95%;
+	border: dashed 1px #ADAFB0;
+	padding: 4px;
+}
+
+.inputButton {
+	padding: 6px;
+	float: right;
+	color: #FFF;
+	background: #94c722;
+	font-family: Tahoma, sans-serif;
+	border: none;
+	text-shadow: 1px 1px 2px #000;
+}
+
+#banner {
+	position: relative;
+	padding: 0;
+	height: 264px;
+	width: 1180px;
+	margin: 0 0 0 0;
+	background: #4E6474;
+}
+
+#box1 {
+	margin: 0 0 24px 0;
+	overflow: hidden;
+}
+
+#box2 {
+	margin: 0 0 24px 0;
+	overflow: hidden;
+}
+
+#box3 {
+	overflow: hidden;
+}
+
+#content {
+	width: 530px;
+	margin: 0 0 0 324px;
+	padding: 0;
+}
+
+#copyright {
+	margin: 0 0 16px 0;
+	padding: 48px 0 76px 0;
+	text-align: center;
+}
+
+	#copyright a {
+		color: #3C3D3D;
+	}
+
+#headerMain {
+	position: relative;
+	width: 1180px;
+}
+
+#logo {
+	position: absolute;
+	top: 0;
+	left: 28px;
+	padding-top: 20px;
+	/*height: 154px;
+	line-height: 154px;*/
+}
+
+	#logo a {
+		text-decoration: none;
+		color: #000;
+	}
+
+		#logo a span {
+			color: #94c722;
+		}
+
+	#logo h1 {
+		font-size: 3.25em;
+		font-family: Tahoma, sans-serif;
+	}
+
+#main {
+	position: relative;
+	padding: 28px 0px;
+	/*width: 1124px;*/
+	margin: 0 0 0 0;
+}
+
+	#main .sectionList {
+		list-style: none;
+		padding-left: 0;
+	}
+
+		#main .sectionList li {
+			clear: both;
+			padding: 16px 0 16px 0;
+		}
+
+	#main ul {
+		list-style: none;
+	}
+
+.menu {
+	background: #e1dfdf;
+	margin: 5px 0px 10px 0px;
+	height: 40px;
+	/*	position: absolute;
+	bottom: 0;
+	left: 0;
+	float:left;
+	height: 52px;
+	line-height: 52px;	
+	width: 1180px;	*/
+	font-family: Tahoma, sans-serif;
+}
+
+	.menu ul {
+		margin: 0px;
+		padding: 0px;
+	}
+
+		.menu ul li {
+			margin: 0px;
+			padding: 0px;
+			list-style: none;
+			float: left;
+		}
+
+			.menu ul li a {
+				font-family: Tahoma, sans-serif;
+				line-height: 40px;
+				padding: 12px 15px;
+				font-size: 13px;
+				text-decoration: none;
+				color: #000 !important;
+				border-right: 1px solid #d3d3d3;
+				text-transform: uppercase;
+			}
+
+				.menu ul li a:hover {
+					color: #000 !important;
+					background: #94c722;
+				}
+
+.active {
+	color: #161616 !important;
+	background: #94c722;
+}
+
+#outer {
+	position: relative;
+	width: 1180px;
+	margin: 0px auto 0 auto;
+}
+
+#search {
+	position: absolute;
+	top: 0;
+	right: 28px;
+	height: 154px;
+	line-height: 154px;
+}
+
+	#search input.button {
+		margin-left: 1em;
+		border: 0;
+		color: #FFF;
+		background: #AA6A3C;
+		padding: 4px;
+		font-family: Tahoma, sans-serif;
+	}
+
+	#search input.text {
+		border: dashed 1px #ADAFB0;
+		padding: 4px;
+	}
+
+#sidebar1 {
+	width: 300px;
+	float: left;
+	padding: 0;
+}
+
+#sidebar2 {
+	width: 300px;
+	float: right;
+	padding: 0;
+}
+
+#home-page #home-con .contact .net-links {
+	height: 30px;
+	padding: 10px 20px 0;
+}
+
+	#home-page #home-con .contact .net-links img {
+		margin: 0 5px;
+	}
+
+
+.contact {
+	width: 1180px;
+	margin: 0 auto;
+	padding: 20px 0px;
+	clear: both;
+	font-size: 12px !important;
+}
+
+.contactRight {
+	width: 580px;
+	float: left;
+	margin-right: 15px;
+}
+
+.contactLeft {
+	width: 580px;
+	float: left;
+}
+
+form {
+	margin: 0px;
+	padding: 0px;
+}
+
+label {
+	display: block;
+	text-transform: uppercase;
+	margin-top: 10px;
+}
+
+textarea {
+	width: 70%;
+	height: 50px;
+	outline: none;
+	padding: 5px;
+}
+
+input {
+	width: 70%;
+	height: 17px;
+	padding: 3px;
+	outline: none;
+	font-size: 11px;
+}
+
+.button {
+	height: 30px;
+	cursor: pointer;
+	float: left;
+	width: 80px;
+	display: block;
+	clear: both;
+	margin: 10px 0px;
+}
+
+.table {
+	margin: 0px;
+	padding: 0px;
+}
+
+.box {
+	padding: 0px;
+	width: 184px;
+	border: 1px solid #ccc;
+	margin: 0px 0px 10px 0px;
+	padding: 3px;
+	text-align: center;
+}
+
+	.box img {
+		width: 100%;
+		height: 100px;
+		margin-bottom: 10px;
+		border-bottom: 1px dashed #ccc;
+		padding-bottom: 10px;
+	}
+
+	.box h1 {
+		margin: 0px;
+		padding: 0px;
+		font-size: 12px;
+		text-transform: uppercase;
+		line-height: 0px;
+		margin-bottom: 15px;
+	}
+
+.boxA {
+	padding: 0px;
+	width: 184px;
+	border: 1px solid #ccc;
+	margin: 0px 0px 10px 0px;
+	padding: 3px;
+	text-align: center;
+}
+
+	.boxA img {
+		width: 100%;
+		height: 100px; /* margin-bottom:10px; border-bottom:1px dashed #ccc; padding-bottom:10px;*/
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+	
+*/
+
+/* general styles */
+
+table, td {
+	font: 100% Arial, Helvetica, sans-serif;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 1em 0;
+}
+
+th, td {
+	text-align: left;
+	padding: .5em;
+	border: 1px solid #fff;
+}
+
+th {
+	background: #690 repeat-x;
+	color: #fff;
+	width: 50px;
+}
+
+td {
+	background: #e5f1f4;
+}
+
+/* tablecloth styles */
+
+tr.even td {
+	background: #cccc99;
+}
+
+tr.odd td {
+	background: #f8fbfc;
+}
+
+.rightimg img {
+	width: 292px;
+	height: 215px;
+}
+
+.con {
+	font-size: 12px !important;
+	margin-left: 10px;
+}
+
+	.con strong {
+		margin-left: 10px;
+		color: #060;
+	}
